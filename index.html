@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monki Pack</title>
+
+    <link href="https://fonts.cdnfonts.com/css/minecraftia" rel="stylesheet">
+
+    <style>
+        /* CYBER LED Background (Green → Red → Orange) */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Minecraftia', sans-serif;
+            background: linear-gradient(135deg, #00ff66, #ff0000, #ff7b00);
+            background-size: 400% 400%;
+            animation: ledGlow 12s ease infinite;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        @keyframes ledGlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* START INTRO */
+        .intro {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+            animation: introFade 2.5s ease forwards;
+        }
+
+        .intro h1 {
+            font-size: 60px;
+            color: #6b00ff;
+            text-shadow: 0 0 20px #6b00ff, 0 0 40px #4b00c9;
+            opacity: 0;
+            animation: introText 2s ease forwards;
+        }
+
+        @keyframes introFade {
+            0% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; visibility: hidden; }
+        }
+
+        @keyframes introText {
+            0% { opacity: 0; transform: scale(0.5); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Overlay */
+        .overlay {
+            background: rgba(0, 0, 0, 0.55);
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        /* PROFILE PICTURE – Round + Netherite Frame + Glow */
+        .logo {
+            display: block;
+            margin: 0 auto;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 10px solid #2a2a2d; /* Netherite */
+            box-shadow:
+                0 0 20px #6b00ff,
+                0 0 40px #4b00c9,
+                0 0 60px #3a0099;
+            image-rendering: pixelated;
+            object-fit: cover;
+        }
+
+        /* Title */
+        h1 {
+            text-align: center;
+            font-size: 48px;
+            margin-top: 20px;
+            text-shadow: 4px 4px #000;
+        }
+
+        /* Download Box */
+        .download-box {
+            max-width: 500px;
+            margin: 50px auto;
+            background: rgba(34, 139, 34, 0.4);
+            padding: 25px;
+            border-radius: 0;
+            border: 4px solid #228B22;
+            box-shadow: 0 0 20px #000;
+        }
+
+        /* Download Buttons */
+        a.download {
+            display: block;
+            background: #3c8527;
+            border: 4px solid #2e6b1f;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            color: white;
+            font-size: 22px;
+            text-decoration: none;
+            transition: 0.2s;
+            image-rendering: pixelated;
+        }
+
+        a.download:hover {
+            background: #4caf2f;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- START INTRO -->
+    <div class="intro">
+        <h1>Monki Pack</h1>
+    </div>
+
+    <div class="overlay">
+
+        <!-- PROFILE PICTURE -->
+        <img src="logo.png" class="logo" alt="Profile Picture">
+
+        <h1>Monki Pack</h1>
+
+        <div class="download-box">
+            <h2 style="text-align:center;">Downloads</h2>
+
+            <a class="download" href="monkis ultimate PvP pack (overlay) 1.21.X.zip" download>
+                Download Monkis Ultimate PvP Pack (Overlay) 1.21.X
+            </a>
+
+            <a class="download" href="monkipack.zip" download>
+                Download MonkiPack
+            </a>
+        </div>
+
+        <footer>
+            © 2026 – Monki Pack
+        </footer>
+
+    </div>
+</body>
+</html>
